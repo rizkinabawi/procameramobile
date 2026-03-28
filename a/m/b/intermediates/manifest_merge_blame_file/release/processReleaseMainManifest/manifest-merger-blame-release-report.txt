@@ -1,0 +1,407 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.anonymous.procameraapp"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+11-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:2:3-77
+11-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:2:20-75
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:3:3-62
+12-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:3:20-60
+13    <uses-permission android:name="android.permission.INTERNET" />
+13-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:4:3-64
+13-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:4:20-62
+14    <uses-permission
+14-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:3-142
+15        android:name="android.permission.READ_EXTERNAL_STORAGE"
+15-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:20-75
+16        android:maxSdkVersion="32" />
+16-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:76-102
+17    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+17-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:6:3-72
+17-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:6:20-70
+18    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+18-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:7:3-73
+18-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:7:20-71
+19    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+19-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:8:3-72
+19-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:8:20-70
+20    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+20-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:9:3-87
+20-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:9:20-85
+21    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+21-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:10:3-68
+21-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:10:20-66
+22    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+22-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:11:3-75
+22-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:11:20-73
+23    <uses-permission android:name="android.permission.VIBRATE" />
+23-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:12:3-63
+23-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:12:20-61
+24    <uses-permission
+24-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:3-143
+25        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+25-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:20-76
+26        android:maxSdkVersion="32" />
+26-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:77-103
+27
+28    <queries>
+28-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:14:3-20:13
+29        <intent>
+29-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:15:5-19:14
+30            <action android:name="android.intent.action.VIEW" />
+30-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:16:7-58
+30-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:16:15-56
+31
+32            <category android:name="android.intent.category.BROWSABLE" />
+32-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:17:7-67
+32-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:17:17-65
+33
+34            <data android:scheme="https" />
+34-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:18:7-37
+34-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:18:13-35
+35        </intent>
+36        <!-- Query open documents -->
+37        <intent>
+37-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:19:9-21:18
+38            <action android:name="android.intent.action.OPEN_DOCUMENT_TREE" />
+38-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:20:13-79
+38-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:20:21-76
+39        </intent>
+40        <intent>
+40-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:23:9-25:18
+41            <action android:name="androidx.camera.extensions.action.VENDOR_ACTION" />
+41-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:24:13-86
+41-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:24:21-83
+42        </intent>
+43    </queries>
+44    <!--
+45  Allows Glide to monitor connectivity status and restart failed requests if users go from a
+46  a disconnected to a connected network state.
+47    -->
+48    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+48-->[expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:12:5-79
+48-->[expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:12:22-76
+49    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+49-->[host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:7:5-79
+49-->[host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:7:22-76
+50
+51    <permission
+51-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+52        android:name="com.anonymous.procameraapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+52-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+53        android:protectionLevel="signature" />
+53-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+54
+55    <uses-permission android:name="com.anonymous.procameraapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+55-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+55-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+56
+57    <application
+57-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:3-31:17
+58        android:name="com.anonymous.procameraapp.MainApplication"
+58-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:16-47
+59        android:allowBackup="true"
+59-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:162-188
+60        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+60-->[androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+61        android:enableOnBackInvokedCallback="false"
+61-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:248-291
+62        android:extractNativeLibs="true"
+63        android:icon="@mipmap/ic_launcher"
+63-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:81-115
+64        android:label="@string/app_name"
+64-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:48-80
+65        android:roundIcon="@mipmap/ic_launcher_round"
+65-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:116-161
+66        android:supportsRtl="true"
+66-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:221-247
+67        android:theme="@style/AppTheme" >
+67-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:189-220
+68        <meta-data
+68-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:5-83
+69            android:name="expo.modules.updates.ENABLED"
+69-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:16-59
+70            android:value="false" />
+70-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:60-81
+71        <meta-data
+71-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:5-105
+72            android:name="expo.modules.updates.EXPO_UPDATES_CHECK_ON_LAUNCH"
+72-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:16-80
+73            android:value="ALWAYS" />
+73-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:81-103
+74        <meta-data
+74-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:5-99
+75            android:name="expo.modules.updates.EXPO_UPDATES_LAUNCH_WAIT_MS"
+75-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:16-79
+76            android:value="0" />
+76-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:80-97
+77
+78        <activity
+78-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:5-30:16
+79            android:name="com.anonymous.procameraapp.MainActivity"
+79-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:15-43
+80            android:configChanges="keyboard|keyboardHidden|orientation|screenSize|screenLayout|uiMode|smallestScreenSize"
+80-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:44-153
+81            android:exported="true"
+81-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:285-308
+82            android:launchMode="singleTask"
+82-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:154-185
+83            android:screenOrientation="portrait"
+83-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:309-345
+84            android:theme="@style/Theme.App.SplashScreen"
+84-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:239-284
+85            android:windowSoftInputMode="adjustResize|adjustPan" >
+85-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:186-238
+86            <intent-filter>
+86-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:26:7-29:23
+87                <action android:name="android.intent.action.MAIN" />
+87-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:27:9-60
+87-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:27:17-58
+88
+89                <category android:name="android.intent.category.LAUNCHER" />
+89-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:28:9-68
+89-->C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:28:19-66
+90            </intent-filter>
+91        </activity>
+92
+93        <meta-data
+93-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:9-11:89
+94            android:name="org.unimodules.core.AppLoader#react-native-headless"
+94-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:10:13-79
+95            android:value="expo.modules.adapters.react.apploader.RNHeadlessAppLoader" />
+95-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-86
+96        <meta-data
+96-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:9-15:45
+97            android:name="com.facebook.soloader.enabled"
+97-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:13-57
+98            android:value="true" />
+98-->[:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:13-33
+99        <meta-data
+99-->[host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:11:9-13:42
+100            android:name="com.google.mlkit.vision.DEPENDENCIES"
+100-->[host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:12:13-64
+101            android:value="barcode_ui" />
+101-->[host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:13:13-39
+102
+103        <provider
+103-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:25:9-34:20
+104            android:name="expo.modules.filesystem.FileSystemFileProvider"
+104-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:26:13-74
+105            android:authorities="com.anonymous.procameraapp.FileSystemFileProvider"
+105-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:27:13-74
+106            android:exported="false"
+106-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:28:13-37
+107            android:grantUriPermissions="true" >
+107-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:29:13-47
+108            <meta-data
+108-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:31:13-33:70
+109                android:name="android.support.FILE_PROVIDER_PATHS"
+109-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:32:17-67
+110                android:resource="@xml/file_system_provider_paths" />
+110-->[host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:33:17-67
+111        </provider>
+112
+113        <uses-library
+113-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:29:9-31:40
+114            android:name="androidx.camera.extensions.impl"
+114-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:30:13-59
+115            android:required="false" />
+115-->[androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:31:13-37
+116
+117        <service
+117-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:24:9-33:19
+118            android:name="androidx.camera.core.impl.MetadataHolderService"
+118-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:25:13-75
+119            android:enabled="false"
+119-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:26:13-36
+120            android:exported="false" >
+120-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:27:13-37
+121            <meta-data
+121-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:30:13-32:89
+122                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+122-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:31:17-103
+123                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+123-->[androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:32:17-86
+124        </service>
+125        <!--
+126        This activity is an invisible delegate activity to start scanner activity
+127        and receive result, so it's unnecessary to support screen orientation and
+128        we can avoid any side effect from activity recreation in any case.
+129        -->
+130        <activity
+130-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:15:9-20:20
+131            android:name="com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity"
+131-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:16:13-107
+132            android:exported="false"
+132-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:17:13-37
+133            android:screenOrientation="portrait" >
+133-->[com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:18:13-49
+134        </activity>
+135
+136        <service
+136-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+137            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+137-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+138            android:directBootAware="true"
+138-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+139            android:exported="false" >
+139-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+140            <meta-data
+140-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+141                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+141-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+142                android:value="com.google.firebase.components.ComponentRegistrar" />
+142-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+143            <meta-data
+143-->[com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+144                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+144-->[com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+145                android:value="com.google.firebase.components.ComponentRegistrar" />
+145-->[com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+146            <meta-data
+146-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+147                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+147-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+148                android:value="com.google.firebase.components.ComponentRegistrar" />
+148-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+149        </service>
+150
+151        <provider
+151-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+152            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+152-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+153            android:authorities="com.anonymous.procameraapp.mlkitinitprovider"
+153-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+154            android:exported="false"
+154-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+155            android:initOrder="99" />
+155-->[com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+156
+157        <meta-data
+157-->[com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:8:9-10:43
+158            android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule"
+158-->[com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:9:13-84
+159            android:value="GlideModule" />
+159-->[com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:10:13-40
+160
+161        <activity
+161-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+162            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+162-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+163            android:exported="false"
+163-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+164            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+164-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+165
+166        <meta-data
+166-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+167            android:name="com.google.android.gms.version"
+167-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+168            android:value="@integer/google_play_services_version" />
+168-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+169
+170        <provider
+170-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+171            android:name="androidx.startup.InitializationProvider"
+171-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+172            android:authorities="com.anonymous.procameraapp.androidx-startup"
+172-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+173            android:exported="false" >
+173-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+174            <meta-data
+174-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+175                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+175-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+176                android:value="androidx.startup" />
+176-->[androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+177            <meta-data
+177-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+178                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+178-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+179                android:value="androidx.startup" />
+179-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+180            <meta-data
+180-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+181                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+181-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+182                android:value="androidx.startup" />
+182-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+183        </provider>
+184
+185        <receiver
+185-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+186            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+186-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+187            android:directBootAware="false"
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+188            android:enabled="true"
+188-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+189            android:exported="true"
+189-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+190            android:permission="android.permission.DUMP" >
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+191            <intent-filter>
+191-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+192                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+192-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+192-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+193            </intent-filter>
+194            <intent-filter>
+194-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+195                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+195-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+195-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+196            </intent-filter>
+197            <intent-filter>
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+198                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+198-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+198-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+199            </intent-filter>
+200            <intent-filter>
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+201                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+201-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+201-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+202            </intent-filter>
+203        </receiver>
+204
+205        <service
+205-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+206            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+206-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+207            android:exported="false" >
+207-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+208            <meta-data
+208-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+209                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+209-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+210                android:value="cct" />
+210-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+211        </service>
+212        <service
+212-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+213            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+213-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+214            android:exported="false"
+214-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+215            android:permission="android.permission.BIND_JOB_SERVICE" >
+215-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+216        </service>
+217
+218        <receiver
+218-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+219            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+219-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+220            android:exported="false" />
+220-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+221    </application>
+222
+223</manifest>

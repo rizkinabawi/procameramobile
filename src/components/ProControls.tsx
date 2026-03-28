@@ -176,6 +176,7 @@ const ProSlider: React.FC<ProSliderProps> = ({
 // === ProControls Panel ===
 const ProControls: React.FC = () => {
   const showProPanel = useCameraStore((s) => s.showProPanel);
+  const setShowProPanel = useCameraStore((s) => s.setShowProPanel);
   const iso = useCameraStore((s) => s.iso);
   const setIso = useCameraStore((s) => s.setIso);
   const shutterSpeed = useCameraStore((s) => s.shutterSpeed);
@@ -212,10 +213,19 @@ const ProControls: React.FC = () => {
 
   return (
     <Animated.View style={[styles.panel, panelStyle]}>
-      {/* Panel header */}
+      {/* Panel header with close button */}
       <View style={styles.panelHeader}>
         <View style={styles.panelHandle} />
-        <Text style={styles.panelTitle}>PRO CONTROLS</Text>
+        <View style={styles.panelTitleRow}>
+          <Text style={styles.panelTitle}>PRO CONTROLS</Text>
+          <TouchableOpacity
+            style={styles.closeBtn}
+            onPress={() => setShowProPanel(false)}
+            hitSlop={{ top: 12, bottom: 12, left: 12, right: 12 }}
+          >
+            <Text style={styles.closeBtnText}>✕</Text>
+          </TouchableOpacity>
+        </View>
       </View>
 
       <View style={styles.slidersContainer}>
@@ -282,19 +292,15 @@ const ProControls: React.FC = () => {
 
 const styles = StyleSheet.create({
   panel: {
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
-    height: LAYOUT.PRO_PANEL_HEIGHT,
-    backgroundColor: 'rgba(14, 14, 14, 0.95)',
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
+    width: '100%',
+    backgroundColor: 'rgba(14, 14, 14, 0.98)',
+    borderTopLeftRadius: 20,
+    borderTopRightRadius: 20,
     paddingHorizontal: 20,
-    paddingTop: 12,
+    paddingTop: 10,
+    paddingBottom: 4,
     borderTopWidth: 0.5,
-    borderColor: 'rgba(255, 255, 255, 0.08)',
-    zIndex: 30,
+    borderColor: 'rgba(255, 255, 255, 0.10)',
   },
   panelHeader: {
     alignItems: 'center',
@@ -305,13 +311,35 @@ const styles = StyleSheet.create({
     height: 4,
     borderRadius: 2,
     backgroundColor: 'rgba(255, 255, 255, 0.2)',
-    marginBottom: 8,
+    marginBottom: 6,
+  },
+  panelTitleRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'center',
+    width: '100%',
+    position: 'relative',
   },
   panelTitle: {
     color: COLORS.textSecondary,
     fontSize: 10,
     fontWeight: '700',
     letterSpacing: 2,
+  },
+  closeBtn: {
+    position: 'absolute',
+    right: 0,
+    backgroundColor: 'rgba(255,255,255,0.08)',
+    borderRadius: 14,
+    width: 28,
+    height: 28,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  closeBtnText: {
+    color: COLORS.textSecondary,
+    fontSize: 13,
+    fontWeight: '700',
   },
   slidersContainer: {
     flex: 1,

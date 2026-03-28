@@ -1,0 +1,24 @@
+@echo off
+"C:\\Users\\rizki\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\cmake.exe" ^
+  "-HC:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native\\ReactAndroid\\cmake-utils\\default-app-setup" ^
+  "-DCMAKE_SYSTEM_NAME=Android" ^
+  "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON" ^
+  "-DCMAKE_SYSTEM_VERSION=29" ^
+  "-DANDROID_PLATFORM=android-29" ^
+  "-DANDROID_ABI=armeabi-v7a" ^
+  "-DCMAKE_ANDROID_ARCH_ABI=armeabi-v7a" ^
+  "-DANDROID_NDK=C:\\Users\\rizki\\AppData\\Local\\Android\\Sdk\\ndk\\27.1.12297006" ^
+  "-DCMAKE_ANDROID_NDK=C:\\Users\\rizki\\AppData\\Local\\Android\\Sdk\\ndk\\27.1.12297006" ^
+  "-DCMAKE_TOOLCHAIN_FILE=C:\\Users\\rizki\\AppData\\Local\\Android\\Sdk\\ndk\\27.1.12297006\\build\\cmake\\android.toolchain.cmake" ^
+  "-DCMAKE_MAKE_PROGRAM=C:\\Users\\rizki\\AppData\\Local\\Android\\Sdk\\cmake\\3.22.1\\bin\\ninja.exe" ^
+  "-DCMAKE_LIBRARY_OUTPUT_DIRECTORY=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android\\app\\build\\intermediates\\cxx\\RelWithDebInfo\\6e3p5ms1\\obj\\armeabi-v7a" ^
+  "-DCMAKE_RUNTIME_OUTPUT_DIRECTORY=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android\\app\\build\\intermediates\\cxx\\RelWithDebInfo\\6e3p5ms1\\obj\\armeabi-v7a" ^
+  "-DCMAKE_BUILD_TYPE=RelWithDebInfo" ^
+  "-DCMAKE_FIND_ROOT_PATH=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android\\app\\.cxx\\RelWithDebInfo\\6e3p5ms1\\prefab\\armeabi-v7a\\prefab" ^
+  "-BC:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android\\app\\.cxx\\RelWithDebInfo\\6e3p5ms1\\armeabi-v7a" ^
+  -GNinja ^
+  "-DPROJECT_BUILD_DIR=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android\\app\\build" ^
+  "-DPROJECT_ROOT_DIR=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\android" ^
+  "-DREACT_ANDROID_DIR=C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native\\ReactAndroid" ^
+  "-DANDROID_STL=c++_shared" ^
+  "-DANDROID_SUPPORT_FLEXIBLE_PAGE_SIZES=ON"

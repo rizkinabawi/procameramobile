@@ -1,9 +1,3 @@
-import type { CapacitorConfig } from '@capacitor/cli';
-
-const config: CapacitorConfig = {
-  appId: 'com.example.app',
-  appName: 'pro-camera-app',
-  webDir: 'www'
-};
-
-export default config;
+// Capacitor config is not used in this Expo-managed app.
+// This file is kept as a stub to avoid breaking any tooling that expects it.
+export {};

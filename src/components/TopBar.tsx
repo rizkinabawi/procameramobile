@@ -1,143 +1,119 @@
 import React from 'react';
 import { View, TouchableOpacity, Text, StyleSheet } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import Animated, {
-  useSharedValue,
-  useAnimatedStyle,
-  withSpring,
-} from 'react-native-reanimated';
-import { COLORS, LAYOUT } from '../utils/constants';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
+import { COLORS } from '../utils/constants';
 import { useCameraStore } from '../store/useCameraStore';
 
 const TopBar: React.FC = () => {
-  const flash = useCameraStore((s) => s.flash);
-  const cycleFlash = useCameraStore((s) => s.cycleFlash);
-  const aspectRatio = useCameraStore((s) => s.aspectRatio);
-  const cycleAspectRatio = useCameraStore((s) => s.cycleAspectRatio);
-  const showGrid = useCameraStore((s) => s.showGrid);
-  const toggleGrid = useCameraStore((s) => s.toggleGrid);
-  const showSettings = useCameraStore((s) => s.showSettings);
-  const setShowSettings = useCameraStore((s) => s.setShowSettings);
-  const showHistogram = useCameraStore((s) => s.showHistogram);
-  const toggleHistogram = useCameraStore((s) => s.toggleHistogram);
-  const mode = useCameraStore((s) => s.mode);
+  const insets = useSafeAreaInsets();
+  const flash            = useCameraStore((s) => s.flash);
+  const cycleFlash       = useCameraStore((s) => s.cycleFlash);
+  const showGrid         = useCameraStore((s) => s.showGrid);
+  const toggleGrid       = useCameraStore((s) => s.toggleGrid);
+  const showSettings     = useCameraStore((s) => s.showSettings);
+  const setShowSettings  = useCameraStore((s) => s.setShowSettings);
+  const showHistogram    = useCameraStore((s) => s.showHistogram);
+  const toggleHistogram  = useCameraStore((s) => s.toggleHistogram);
+  const mode             = useCameraStore((s) => s.mode);
+  const pictureProfile   = useCameraStore((s) => s.pictureProfile);
+  const isRecording      = useCameraStore((s) => s.isRecording);
 
-  const flashIcons: Record<string, string> = {
-    off: 'flash-off',
-    on: 'flash',
-    auto: 'flash',
+  const flashIcon: Record<string, string> = {
+    off: 'flash-off', on: 'flash', auto: 'flash', torch: 'flashlight',
   };
 
+  const modeColor = (isRecording || mode === 'video' || mode === 'timelapse')
+    ? COLORS.red : COLORS.accent;
+
   return (
-    <View style={styles.container}>
-      <View style={styles.bar}>
-        {/* Flash toggle */}
-        <TouchableOpacity style={styles.iconBtn} onPress={cycleFlash}>
-          <Ionicons
-            name={flashIcons[flash] as any}
-            size={22}
-            color={flash === 'off' ? COLORS.textSecondary : COLORS.accent}
-          />
-          {flash === 'auto' && (
-            <Text style={styles.autoLabel}>A</Text>
+    <View style={[styles.container, { paddingTop: insets.top }]}>
+      {/* ── Main icon row ── */}
+      <View style={styles.row}>
+
+        {/* Left group */}
+        <View style={styles.group}>
+          <TouchableOpacity style={styles.iconBtn} onPress={cycleFlash}>
+            <Ionicons name={flashIcon[flash] as any} size={20} color={flash === 'off' ? COLORS.textSecondary : COLORS.accent} />
+            {flash === 'auto' && <Text style={styles.autoLabel}>A</Text>}
+          </TouchableOpacity>
+
+          <TouchableOpacity style={styles.iconBtn} onPress={toggleGrid}>
+            <Ionicons name="grid-outline" size={18} color={showGrid ? COLORS.accent : COLORS.textSecondary} />
+          </TouchableOpacity>
+
+          <TouchableOpacity style={styles.iconBtn} onPress={toggleHistogram}>
+            <Ionicons name="stats-chart-outline" size={17} color={showHistogram ? COLORS.accent : COLORS.textSecondary} />
+          </TouchableOpacity>
+        </View>
+
+        {/* Center: mode + profile */}
+        <View style={styles.center}>
+          <View style={[styles.modeDot, { backgroundColor: modeColor }]} />
+          <Text style={styles.modeName}>{mode.toUpperCase()}</Text>
+          {pictureProfile !== 'STD' && (
+            <View style={styles.profileChip}>
+              <Text style={styles.profileChipText}>{pictureProfile}</Text>
+            </View>
           )}
-        </TouchableOpacity>
+        </View>
 
-        {/* Grid toggle */}
-        <TouchableOpacity style={styles.iconBtn} onPress={toggleGrid}>
-          <Ionicons
-            name="grid-outline"
-            size={20}
-            color={showGrid ? COLORS.accent : COLORS.textSecondary}
-          />
-        </TouchableOpacity>
-
-        {/* Aspect ratio */}
-        <TouchableOpacity style={styles.ratioBtn} onPress={cycleAspectRatio}>
-          <Text style={styles.ratioText}>{aspectRatio}</Text>
-        </TouchableOpacity>
-
-        {/* Histogram toggle */}
-        <TouchableOpacity style={styles.iconBtn} onPress={toggleHistogram}>
-          <Ionicons
-            name="stats-chart-outline"
-            size={18}
-            color={showHistogram ? COLORS.accent : COLORS.textSecondary}
-          />
-        </TouchableOpacity>
-
-        {/* Settings */}
-        <TouchableOpacity
-          style={styles.iconBtn}
-          onPress={() => setShowSettings(!showSettings)}
-        >
-          <Ionicons
-            name="settings-outline"
-            size={20}
-            color={COLORS.textSecondary}
-          />
-        </TouchableOpacity>
+        {/* Right group */}
+        <View style={styles.group}>
+          <TouchableOpacity style={styles.iconBtn} onPress={() => setShowSettings(!showSettings)}>
+            <Ionicons name="settings-outline" size={20} color={showSettings ? COLORS.accent : COLORS.textSecondary} />
+          </TouchableOpacity>
+        </View>
       </View>
 
-      {/* Mode indicator */}
-      <View style={styles.modeIndicator}>
-        <View style={[styles.modeDot, { backgroundColor: mode === 'video' || mode === 'timelapse' ? COLORS.red : COLORS.accent }]} />
-        <Text style={styles.modeName}>{mode.toUpperCase()}</Text>
-      </View>
+      {/* ── Divider ── */}
+      <View style={styles.divider} />
     </View>
   );
 };
 
 const styles = StyleSheet.create({
   container: {
-    paddingTop: 50,
-    paddingHorizontal: 16,
+    backgroundColor: '#0A0A0A',
+    borderBottomWidth: 0.5,
+    borderBottomColor: 'rgba(255,255,255,0.07)',
     zIndex: 20,
   },
-  bar: {
+  row: {
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    height: LAYOUT.TOP_BAR_HEIGHT,
-    backgroundColor: 'rgba(10, 10, 10, 0.7)',
-    borderRadius: 16,
-    paddingHorizontal: 12,
-    borderWidth: 0.5,
-    borderColor: 'rgba(255, 255, 255, 0.06)',
+    height: 44,
+    paddingHorizontal: 10,
+  },
+  group: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 2,
+    minWidth: 80,
+  },
+  center: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
+    flex: 1,
+    justifyContent: 'center',
   },
   iconBtn: {
-    width: 40,
-    height: 40,
+    width: 38,
+    height: 38,
     alignItems: 'center',
     justifyContent: 'center',
     flexDirection: 'row',
+    borderRadius: 8,
   },
   autoLabel: {
     color: COLORS.accent,
-    fontSize: 9,
+    fontSize: 8,
     fontWeight: '700',
-    marginLeft: -2,
-    marginTop: -8,
-  },
-  ratioBtn: {
-    paddingHorizontal: 10,
-    paddingVertical: 5,
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.15)',
-  },
-  ratioText: {
-    color: COLORS.textPrimary,
-    fontSize: 12,
-    fontWeight: '600',
-    letterSpacing: 0.5,
-  },
-  modeIndicator: {
-    flexDirection: 'row',
-    alignItems: 'center',
-    justifyContent: 'center',
-    marginTop: 8,
-    gap: 6,
+    position: 'absolute',
+    bottom: 5,
+    right: 5,
   },
   modeDot: {
     width: 6,
@@ -147,8 +123,23 @@ const styles = StyleSheet.create({
   modeName: {
     color: COLORS.textSecondary,
     fontSize: 11,
-    fontWeight: '600',
+    fontWeight: '700',
     letterSpacing: 1.5,
+  },
+  profileChip: {
+    paddingHorizontal: 5,
+    paddingVertical: 1,
+    backgroundColor: COLORS.accentDim,
+    borderRadius: 4,
+  },
+  profileChipText: {
+    color: COLORS.accent,
+    fontSize: 8,
+    fontWeight: '800',
+    letterSpacing: 0.8,
+  },
+  divider: {
+    height: 0,
   },
 });
 

@@ -1,67 +1,103 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useRef } from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import Animated, {
   useSharedValue,
   useAnimatedStyle,
   withSpring,
-  interpolate,
+  interpolateColor,
+  useDerivedValue,
 } from 'react-native-reanimated';
+import { Accelerometer } from 'expo-sensors';
 import { COLORS } from '../utils/constants';
 import { useCameraStore } from '../store/useCameraStore';
 
+const TRACK_WIDTH = 120;
+const BUBBLE_RANGE = 44; // px movement from center
+const LEVEL_THRESHOLD = 1.5; // degrees considered "level"
+
 const LevelIndicator: React.FC = () => {
   const showLevel = useCameraStore((s) => s.showLevel);
-  const [tilt, setTilt] = useState(0);
-  const rotation = useSharedValue(0);
+
+  // Shared values driven by real sensor
+  const rollDeg = useSharedValue(0);   // left-right tilt (horizon level)
+  const pitchDeg = useSharedValue(0);  // forward-back tilt
 
   useEffect(() => {
-    // Simulate gyroscope with a gentle wobble
-    let interval: ReturnType<typeof setInterval>;
-    if (showLevel) {
-      interval = setInterval(() => {
-        const newTilt = (Math.random() - 0.5) * 6; // ±3 degrees
-        setTilt(newTilt);
-        rotation.value = withSpring(newTilt, { damping: 20, stiffness: 100 });
-      }, 1500);
-    }
-    return () => clearInterval(interval);
+    if (!showLevel) return;
+
+    Accelerometer.setUpdateInterval(100); // 10Hz
+    const sub = Accelerometer.addListener(({ x, y, z }) => {
+      // Roll: device tilted left/right (horizon)
+      const roll = Math.atan2(x, Math.sqrt(y * y + z * z)) * (180 / Math.PI);
+      // Pitch: device tilted forward/back
+      const pitch = Math.atan2(y, Math.sqrt(x * x + z * z)) * (180 / Math.PI);
+
+      rollDeg.value = withSpring(roll, { damping: 20, stiffness: 120 });
+      pitchDeg.value = withSpring(pitch, { damping: 20, stiffness: 120 });
+    });
+
+    return () => sub.remove();
   }, [showLevel]);
 
-  const lineStyle = useAnimatedStyle(() => {
-    const isLevel = Math.abs(rotation.value) < 1;
+  // Bubble X position = roll
+  const bubbleXStyle = useAnimatedStyle(() => {
+    const clampedRoll = Math.max(-LEVEL_THRESHOLD * 10, Math.min(LEVEL_THRESHOLD * 10, rollDeg.value));
+    const x = (clampedRoll / (LEVEL_THRESHOLD * 10)) * BUBBLE_RANGE;
+    const isLevel = Math.abs(rollDeg.value) < LEVEL_THRESHOLD;
     return {
-      transform: [{ rotate: `${rotation.value}deg` }],
-      backgroundColor: isLevel ? COLORS.levelGreen : COLORS.textSecondary,
+      transform: [{ translateX: x }],
+      backgroundColor: isLevel ? COLORS.levelGreen : COLORS.accent,
     };
   });
 
-  const bubbleStyle = useAnimatedStyle(() => {
+  // Horizon line rotation = roll angle
+  const lineStyle = useAnimatedStyle(() => {
+    const isLevel = Math.abs(rollDeg.value) < LEVEL_THRESHOLD;
     return {
-      transform: [{ translateX: interpolate(rotation.value, [-5, 5], [-20, 20]) }],
+      transform: [{ rotate: `${rollDeg.value}deg` }],
+      backgroundColor: isLevel ? COLORS.levelGreen : 'rgba(255,255,255,0.4)',
     };
   });
+
+  // Degree display
+  const degreeStyle = useAnimatedStyle(() => ({
+    opacity: 1,
+  }));
 
   if (!showLevel) return null;
 
   return (
     <View style={styles.container}>
-      <View style={styles.trackContainer}>
-        {/* Track marks */}
-        <View style={[styles.mark, { left: '20%' }]} />
-        <View style={[styles.mark, { left: '40%' }]} />
-        <View style={[styles.centerMark, { left: '50%', marginLeft: -0.5 }]} />
-        <View style={[styles.mark, { left: '60%' }]} />
-        <View style={[styles.mark, { left: '80%' }]} />
+      {/* Pitch indicator (vertical strip on left) */}
+      <View style={styles.pitchTrack}>
+        <Animated.View style={[styles.pitchBubble, useAnimatedStyle(() => ({
+          transform: [{ translateY: Math.max(-20, Math.min(20, pitchDeg.value)) * 0.8 }],
+          backgroundColor: Math.abs(pitchDeg.value) < LEVEL_THRESHOLD ? COLORS.levelGreen : COLORS.accent,
+        }))]} />
+        <View style={styles.pitchCenter} />
+      </View>
 
-        {/* Level line */}
+      {/* Main horizon level */}
+      <View style={styles.trackContainer}>
+        {/* Tick marks */}
+        {[-40, -20, 0, 20, 40].map((pos, i) => (
+          <View
+            key={i}
+            style={[styles.mark, { left: TRACK_WIDTH / 2 + pos, height: pos === 0 ? 12 : 7 }]}
+          />
+        ))}
+
+        {/* Rotating horizon line */}
         <Animated.View style={[styles.levelLine, lineStyle]} />
 
-        {/* Bubble */}
-        <Animated.View style={[styles.bubble, bubbleStyle]} />
+        {/* Sliding bubble */}
+        <Animated.View style={[styles.bubble, bubbleXStyle]} />
       </View>
-      <Text style={styles.label}>
-        {Math.abs(tilt).toFixed(1)}°
-      </Text>
+
+      {/* Roll degree readout */}
+      <Animated.Text style={[styles.degreeText, degreeStyle]}>
+        {Math.abs(rollDeg.value) < LEVEL_THRESHOLD ? '━━' : `${rollDeg.value > 0 ? '+' : ''}${rollDeg.value.toFixed(1)}°`}
+      </Animated.Text>
     </View>
   );
 };
@@ -69,50 +105,66 @@ const LevelIndicator: React.FC = () => {
 const styles = StyleSheet.create({
   container: {
     position: 'absolute',
-    bottom: 12,
-    left: '50%',
-    marginLeft: -60,
-    width: 120,
+    bottom: 60,
+    alignSelf: 'center',
     alignItems: 'center',
+    flexDirection: 'row',
+    gap: 8,
     zIndex: 10,
   },
+  pitchTrack: {
+    width: 4,
+    height: 48,
+    backgroundColor: 'rgba(255,255,255,0.15)',
+    borderRadius: 2,
+    alignItems: 'center',
+    justifyContent: 'center',
+    overflow: 'hidden',
+  },
+  pitchBubble: {
+    width: 4,
+    height: 8,
+    borderRadius: 2,
+    position: 'absolute',
+  },
+  pitchCenter: {
+    width: 6,
+    height: 1,
+    backgroundColor: 'rgba(255,255,255,0.4)',
+    position: 'absolute',
+  },
   trackContainer: {
-    width: 100,
-    height: 20,
+    width: TRACK_WIDTH,
+    height: 26,
     justifyContent: 'center',
     alignItems: 'center',
+    position: 'relative',
   },
   levelLine: {
-    width: 80,
-    height: 2,
+    width: TRACK_WIDTH - 16,
+    height: 1.5,
     borderRadius: 1,
   },
   mark: {
     position: 'absolute',
     width: 1,
-    height: 6,
-    backgroundColor: 'rgba(255, 255, 255, 0.3)',
-  },
-  centerMark: {
-    position: 'absolute',
-    width: 1,
-    height: 10,
-    backgroundColor: 'rgba(255, 255, 255, 0.5)',
+    backgroundColor: 'rgba(255,255,255,0.25)',
+    bottom: '30%',
   },
   bubble: {
     position: 'absolute',
-    width: 8,
-    height: 8,
-    borderRadius: 4,
-    backgroundColor: COLORS.accent,
-    borderWidth: 1,
-    borderColor: 'rgba(255, 255, 255, 0.3)',
+    width: 10,
+    height: 10,
+    borderRadius: 5,
+    borderWidth: 1.5,
+    borderColor: 'rgba(255,255,255,0.5)',
   },
-  label: {
+  degreeText: {
     color: COLORS.textSecondary,
     fontSize: 10,
     fontFamily: 'Courier',
-    marginTop: 2,
+    minWidth: 30,
+    textAlign: 'left',
   },
 });
 

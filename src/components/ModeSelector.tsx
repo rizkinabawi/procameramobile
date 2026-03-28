@@ -29,7 +29,7 @@ const ModeSelector: React.FC = () => {
   }, [mode, setMode, setShowProPanel]);
 
   useEffect(() => {
-    const idx = CAMERA_MODES.findIndex((m) => m.id === mode);
+    const idx = ([...CAMERA_MODES] as typeof CAMERA_MODES[number][]).findIndex((m) => m.id === mode);
     if (scrollRef.current && idx >= 0) {
       const offset = idx * MODE_ITEM_WIDTH - (LAYOUT.SCREEN_WIDTH / 2 - MODE_ITEM_WIDTH / 2);
       scrollRef.current.scrollTo({ x: Math.max(0, offset), animated: true });

@@ -1,0 +1,218 @@
+[
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_simplelineicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_simplelineicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xhdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_evilicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_evilicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xhdpi_ic_launcher_background.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontisto.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontisto.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_antdesign.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_antdesign.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_zocial.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_zocial.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_regular.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_regular.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_feather.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_feather.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_regular.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_regular.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxhdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_materialcommunityicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_materialcommunityicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-hdpi_ic_launcher_background.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-hdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_entypo.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_entypo.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_foundation.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_foundation.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable-xhdpi_splashscreen_logo.png.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable-xhdpi/splashscreen_logo.png"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-mdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-mdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_brands.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_brands.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable-xxxhdpi_splashscreen_logo.png.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable-xxxhdpi/splashscreen_logo.png"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable-xxhdpi_splashscreen_logo.png.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable-xxhdpi/splashscreen_logo.png"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable-hdpi_splashscreen_logo.png.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable-hdpi/splashscreen_logo.png"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_solid.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome5_solid.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-mdpi_ic_launcher_background.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-mdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_octicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_octicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_brands.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_brands.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-hdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-hdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_materialicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_materialicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_ionicons.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_ionicons.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxxhdpi_ic_launcher_monochrome.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxxhdpi/ic_launcher_monochrome.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_solid.ttf.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/node_modules_expo_vectoricons_build_vendor_reactnativevectoricons_fonts_fontawesome6_solid.ttf"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxhdpi_ic_launcher_background.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxxhdpi_ic_launcher_background.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxxhdpi/ic_launcher_background.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable_rn_edit_text_material.xml.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable/rn_edit_text_material.xml"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/raw_keep.xml.flat",
+        "source": "com.anonymous.procameraapp-react-1:/raw/keep.xml"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/drawable-mdpi_splashscreen_logo.png.flat",
+        "source": "com.anonymous.procameraapp-main-6:/drawable-mdpi/splashscreen_logo.png"
+    },
+    {
+        "merged": "com.anonymous.procameraapp-release-5:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.anonymous.procameraapp-main-6:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    }
+]

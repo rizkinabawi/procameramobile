@@ -1,0 +1,982 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:1-32:12
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:1-32:12
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:1-32:12
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:1-32:12
+MERGED from [:react-native-gesture-handler] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-safe-area-context] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-screens] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-screens\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:expo] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:react-native-reanimated] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-18:12
+MERGED from [:react-native-worklets] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-worklets\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [:expo-log-box] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\@expo\log-box\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.font:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c5bb6bb979612030871aadac16367f4b\transformed\expo.modules.font-55.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:2:1-19:12
+MERGED from [com.facebook.react:react-android:0.83.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\60ddc0473ee447078e233d10153a3638\transformed\react-android-0.83.2-release\AndroidManifest.xml:2:1-12:12
+MERGED from [:expo-constants] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-constants\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:2:1-7:12
+MERGED from [expo.modules.webview:expo.modules.webview:55.0.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9c9aec16bbabd43428ae6924b2dcd7e4\transformed\expo.modules.webview-55.0.3\AndroidManifest.xml:2:1-7:12
+MERGED from [expo.modules.asset:expo.modules.asset:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\92693c259cb5342267aad14b02e51bfb\transformed\expo.modules.asset-55.0.10\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.blur:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\410e0b3cd2716f2e1180439bb024dd1f\transformed\expo.modules.blur-55.0.10\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:2:1-16:12
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:2:1-37:12
+MERGED from [host.exp.exponent:expo.modules.haptics:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f5bda62d21c64ec6c8e82db8ce36bf7e\transformed\expo.modules.haptics-55.0.9\AndroidManifest.xml:2:1-9:12
+MERGED from [host.exp.exponent:expo.modules.keepawake:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cf51b9cf581a6099852b98d0e2dfb3e1\transformed\expo.modules.keepawake-55.0.4\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.lineargradient:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3b36fd7e6179f4f755a5805eb038eb70\transformed\expo.modules.lineargradient-55.0.9\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.linking:55.0.8] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3e0538f030a6b9051423fb358eb26b5\transformed\expo.modules.linking-55.0.8\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:2:1-15:12
+MERGED from [expo.modules.router:expo.modules.router:55.0.7] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14664b3fea99d7489333940820d14209\transformed\expo.modules.router-55.0.7\AndroidManifest.xml:2:1-7:12
+MERGED from [host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b46b217c3af3d2de7de0f0730d4c4b13\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.camera:camera-mlkit-vision:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b9b423de50babdf64b63b8c4b46d7674\transformed\camera-mlkit-vision-1.5.1\AndroidManifest.xml:14:1-22:12
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:17:1-34:12
+MERGED from [androidx.camera:camera-video:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5b36ccf4154ec309bfcbfafa2442ae05\transformed\camera-video-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-lifecycle:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b4723412db8caab796e88433b47818f1\transformed\camera-lifecycle-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:17:1-36:12
+MERGED from [androidx.camera:camera-view:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\913a8789c61a42698c4b8faf618445ce\transformed\camera-view-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.penfeizhou.android.animation:glide-plugin:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c422bab1975bcfa0db60928663da9253\transformed\glide-plugin-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b3ec22aba20f8ab7bb7badc55ea17272\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83403170eb525a4bbaa62f8f0e12b817\transformed\constraintlayout-2.1.0\AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:2:1-23:12
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\05259cd6f617775fa1f43f797bcdcc9c\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6948958205cdd36d6ef5b67f0557d17\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:2:1-18:12
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:2:1-26:12
+MERGED from [com.github.penfeizhou.android.animation:awebp:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\171f50a051b76cff13db03064769d97e\transformed\awebp-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.penfeizhou.android.animation:apng:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\70c00ee291e3a777db8a2415814c802f\transformed\apng-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.penfeizhou.android.animation:gif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\de26225d133d9c9841f2085b91f76ba4\transformed\gif-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.penfeizhou.android.animation:avif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2b316f839d34b50c0e082b9ea8742e5b\transformed\avif-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.penfeizhou.android.animation:frameanimation:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d569fac35007b8298a716fd85ceb5eb1\transformed\frameanimation-3.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2156875ab6fc76cd1dd3bea8e46a7689\transformed\appcompat-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9a127c40fa3494644a06f04c55a7c351\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.github.bumptech.glide:avif-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c65bb2f6d45f674dd70c8ac3fe559e3\transformed\avif-integration-5.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [jp.wasabeef:glide-transformations:4.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\969c2a4714354274e494e851348afa94\transformed\glide-transformations-4.3.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:2:1-13:12
+MERGED from [com.github.bumptech.glide:glide:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2ae8836356f3a227448589506557bf71\transformed\glide-5.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\af7e040b57a7f395a93efbdbfd576138\transformed\viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f005e88b7a21907bca8b31d6fc29abdf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8bd77048de81a4a1e316bad1dc67ecf6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:2:1-5:12
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.fragment:fragment:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3cd27e4cda59c7bb7bc7f88d2de200e6\transformed\fragment-1.8.9\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\849b8ef618ae8d1580b727c9dd84b123\transformed\fragment-ktx-1.8.9\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd2f8345bdd0de47bc7ef2967a9558ab\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b5eacdd7cbf436ec7f3bc6d7d72d75e6\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a8bc987827b03f12aaa8a115846312f5\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b11e319c55a0783a4fbd42f3ae640cb6\transformed\autofill-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [com.facebook.fresco:animated-gif:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae7cbc2a0980318ac6b29a2a25c955d0\transformed\animated-gif-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:webpsupport:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\dd191d41e93f6501a7a17a2046ad5099\transformed\webpsupport-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fresco:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e9584270fb585dd3480821eaae95f7d6\transformed\fresco-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4c7c2824ab147ae21bde64e71b9a7d8\transformed\imagepipeline-okhttp3-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:animated-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e1d4f1e99f7583dda7f4b4735258fc9b\transformed\animated-base-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:animated-drawable:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6b591f9fabb408c0354e186e9b5f915\transformed\animated-drawable-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:vito-options:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9b6065305b3f8699fec90644e8063e94\transformed\vito-options-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:drawee:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7ba40c995a4071f79f1115ab48e86040\transformed\drawee-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\576473ee31e9c049db63294df256e811\transformed\nativeimagefilters-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2e6fd7f28d761f394ac132de3d408d4a\transformed\memory-type-native-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c17a4cecd0ce5ecd83eef5eff29ab9f6\transformed\memory-type-java-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\535348b57afb213347b569d550f0004a\transformed\imagepipeline-native-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\487377c31e71d4da5b1690515c151b62\transformed\memory-type-ashmem-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91fc617a6633ed3dba8542f05239a329\transformed\imagepipeline-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\59eeefb4098286c64dec423ac5bc5dac\transformed\nativeimagetranscoder-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6edec29663c460176b393aed741c94f8\transformed\imagepipeline-base-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:urimod:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96dbac9044a397bcb2383bdb5d8c0872\transformed\urimod-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:vito-source:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ebfd16f75c43b184cd8fb8eb6e06f948\transformed\vito-source-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:middleware:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14e751c1e786ff2b9464bce758dc25a7\transformed\middleware-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:ui-common:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\77ee66fea1e8a9c7278340935bcdabca\transformed\ui-common-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:soloader:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cb1a906683ffe68f08c6663c50601314\transformed\soloader-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:fbcore:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\df7295ca11066cb24ab16dc067251b8a\transformed\fbcore-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b686af0069f8e4c52c75df63dc6ef831\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d5d51c3aae963243627edeeeaee9df5e\transformed\documentfile-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3fe39f3697fb184c687b247c666250c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition-ktx:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1569aa59ef0c1f7556dcc860159fa199\transformed\transition-ktx-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.transition:transition:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4d1c706208610c7bf3c4584a8de5e51\transformed\transition-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0816e285a3f26b334a000787de20537e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f639d55ee38de3ee99dc02146bcd52af\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\43483f0dfc807ab98e6815f7d851a88c\transformed\recyclerview-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd81726bde3e59eff8fec7b7a09eb884\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c30380080f20a416f018b68c1d77086\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media:media:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\20ed6e8c866eed353cac419fe21a612b\transformed\media-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9d0627d23c6d72cc9b7a9b5d84838ab5\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91419f99a596cceafda13b265a280a8f\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d85c812ce90b17d5d8e8d0db9c7dd25\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e0b215323855ce8e1450a28635f6ceb9\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1da90413fbb6cd595b8ce049857c7055\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5afc7a2ac13b832258d221c26907ffe8\transformed\activity-ktx-1.11.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7badc9a54b6e20b0a174784e234245cf\transformed\activity-1.11.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae54946219fe7459634f510439327498\transformed\graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\eb4474fa6d28efe9ebfdb58c3089abfd\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1a3f90b8b5be9c8dfe468cbf10558f01\transformed\savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\17e14c39fe2d6e36cc9a0b7437e57239\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2cdfd8e9c502e0ca37b3bf2ff9e66f06\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fcd343201fe62448ef22e7e27c8935b7\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5567d2d6ab219676f745d67b005c9a87\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\045fbd66693682e05ecd08e56ed65b04\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ab82ff9ad1abe9e4b4d5df7d36b612c1\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7b67342386f00a1c51ae418120a4095\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\706475136dfcab28a4f99754b63f71b8\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8f8f2fa0bc2fbcf73ac84fb32488eaaf\transformed\core-ktx-1.17.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7d380b3f5dd8938ea8bf25f15c310de\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\caff3ab1c8d182fef05bb465dc4dd549\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [com.facebook.fresco:ui-core:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5157f4a20372d797517e77940141a4ab\transformed\ui-core-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.hermes:hermes-android:0.14.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d956736c94b8ea00c5531a9891d1ab19\transformed\hermes-android-0.14.1-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1d863f0d4ad715481e2a11e676d0122c\transformed\exifinterface-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b40ae27b825aea21208bceaaa5231df2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9bb2717a112977c044dddf5625365645\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\75d1989866fd49bf7d724dd5ac94d824\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9ef28742a5b62bf17502bfec07e1149b\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7809c40b4583673357f9e6f5c8cc8346\transformed\featurecombinationquery-1.5.1\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:15:1-38:12
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3445b9334f738126391359224d3ad7bd\transformed\transport-api-2.2.1\AndroidManifest.xml:15:1-22:12
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f1aca5b28262c7ba16499a2a5ee50bde\transformed\firebase-components-16.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\976ec3aae4ba93ca08fa27e17f279af7\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:15:1-23:12
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a736b5c9afd2379f1dbe495c4d905b05\transformed\gifdecoder-5.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ba7bb923cf6df1a94b33b14de9414151\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fdd8a03cab2df7deeb613d4d4bd3cb41\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3765242ecf5e66c6088eff94df2724ac\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7a4c290df975e7e1e591549c382f8721\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\12e5c6b632c2bec68888ff26352e0e5a\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fresco:vito-renderer:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d7d5820ce759ee5809a2e23557f08bb\transformed\vito-renderer-3.6.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83198c47a1c402754cadaa99718025d1\transformed\fbjni-0.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:2:1-17:12
+MERGED from [com.github.Dimezis:BlurView:version-3.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3bd4bb06babaaa0849d71d4a19cfa37f\transformed\BlurView-version-3.1.0\AndroidManifest.xml:2:1-9:12
+MERGED from [com.caverock:androidsvg-aar:1.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\712bdf7d89a366f313f2ea2e06407ee4\transformed\androidsvg-aar-1.4\AndroidManifest.xml:2:1-11:12
+MERGED from [org.aomedia.avif.android:avif:1.1.1.14d8e3c4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9efb87d88210566a68cded90bbb4097d\transformed\avif-1.1.1.14d8e3c4\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\847b4975f945dc95c7611caf4329bb42\transformed\disklrucache-5.0.5\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\89a265982a85507bfadd68f657746897\transformed\image-1.0.0-beta1\AndroidManifest.xml:2:1-9:12
+	package
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:70-116
+	android:versionCode
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.ACCESS_MEDIA_LOCATION
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:2:3-77
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:2:20-75
+uses-permission#android.permission.CAMERA
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:3:3-62
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:7:5-65
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:7:5-65
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:3:20-60
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:4:3-64
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:7:5-67
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:7:5-67
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:8:5-67
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:8:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:4:20-62
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:3-142
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:15:5-17:38
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:15:5-17:38
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:12:5-14:38
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:12:5-14:38
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:8:5-10:38
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:8:5-10:38
+	android:maxSdkVersion
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:76-102
+		REJECTED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:17:9-35
+		REJECTED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:14:9-35
+		REJECTED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:10:9-35
+	tools:replace
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:103-140
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:5:20-75
+uses-permission#android.permission.READ_MEDIA_AUDIO
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:6:3-72
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:6:20-70
+uses-permission#android.permission.READ_MEDIA_IMAGES
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:7:3-73
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:7:20-71
+uses-permission#android.permission.READ_MEDIA_VIDEO
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:8:3-72
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:8:20-70
+uses-permission#android.permission.READ_MEDIA_VISUAL_USER_SELECTED
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:9:3-87
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:7:5-90
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:7:5-90
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:9:20-85
+uses-permission#android.permission.RECORD_AUDIO
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:10:3-68
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:8:5-71
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:8:5-71
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:10:20-66
+uses-permission#android.permission.SYSTEM_ALERT_WINDOW
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:11:3-75
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:11:20-73
+uses-permission#android.permission.VIBRATE
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:12:3-63
+MERGED from [host.exp.exponent:expo.modules.haptics:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f5bda62d21c64ec6c8e82db8ce36bf7e\transformed\expo.modules.haptics-55.0.9\AndroidManifest.xml:7:5-66
+MERGED from [host.exp.exponent:expo.modules.haptics:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f5bda62d21c64ec6c8e82db8ce36bf7e\transformed\expo.modules.haptics-55.0.9\AndroidManifest.xml:7:5-66
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:12:20-61
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:3-143
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:9:5-11:38
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:9:5-11:38
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:11:5-13:38
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:11:5-13:38
+	android:maxSdkVersion
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:77-103
+		REJECTED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:11:9-35
+		REJECTED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:13:9-35
+	tools:replace
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:104-141
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:13:20-76
+queries
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:14:3-20:13
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:16:5-22:15
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:16:5-22:15
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:22:5-26:15
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:22:5-26:15
+intent#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+data:scheme:https
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:15:5-19:14
+action#android.intent.action.VIEW
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:16:7-58
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:16:15-56
+category#android.intent.category.BROWSABLE
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:17:7-67
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:17:17-65
+data
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:18:7-37
+	android:scheme
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:18:13-35
+application
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:3-31:17
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:3-31:17
+MERGED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:5-16:19
+MERGED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:8:5-16:19
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:10:5-14:19
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:10:5-14:19
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:24:5-35:19
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:24:5-35:19
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b46b217c3af3d2de7de0f0730d4c4b13\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b46b217c3af3d2de7de0f0730d4c4b13\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:28:5-32:19
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:28:5-32:19
+MERGED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:23:5-34:19
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83403170eb525a4bbaa62f8f0e12b817\transformed\constraintlayout-2.1.0\AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83403170eb525a4bbaa62f8f0e12b817\transformed\constraintlayout-2.1.0\AndroidManifest.xml:9:5-20
+MERGED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:8:5-21:19
+MERGED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:8:5-21:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:8:5-16:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:8:5-24:19
+MERGED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:7:5-11:19
+MERGED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:7:5-11:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:4:5-6:19
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8bd77048de81a4a1e316bad1dc67ecf6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8bd77048de81a4a1e316bad1dc67ecf6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:4:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:5:5-7:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:28:5-36:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:25:5-39:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ba7bb923cf6df1a94b33b14de9414151\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ba7bb923cf6df1a94b33b14de9414151\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:11:5-15:19
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:11:5-15:19
+MERGED from [com.github.Dimezis:BlurView:version-3.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3bd4bb06babaaa0849d71d4a19cfa37f\transformed\BlurView-version-3.1.0\AndroidManifest.xml:7:5-20
+MERGED from [com.github.Dimezis:BlurView:version-3.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3bd4bb06babaaa0849d71d4a19cfa37f\transformed\BlurView-version-3.1.0\AndroidManifest.xml:7:5-20
+MERGED from [org.aomedia.avif.android:avif:1.1.1.14d8e3c4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9efb87d88210566a68cded90bbb4097d\transformed\avif-1.1.1.14d8e3c4\AndroidManifest.xml:5:5-6:19
+MERGED from [org.aomedia.avif.android:avif:1.1.1.14d8e3c4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9efb87d88210566a68cded90bbb4097d\transformed\avif-1.1.1.14d8e3c4\AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\89a265982a85507bfadd68f657746897\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\89a265982a85507bfadd68f657746897\transformed\image-1.0.0-beta1\AndroidManifest.xml:7:5-20
+	android:extractNativeLibs
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:221-247
+	android:label
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:48-80
+	android:roundIcon
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:116-161
+	android:icon
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:81-115
+	android:allowBackup
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:162-188
+	android:theme
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:189-220
+	android:enableOnBackInvokedCallback
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:248-291
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:21:16-47
+meta-data#expo.modules.updates.ENABLED
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:5-83
+	android:value
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:60-81
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:22:16-59
+meta-data#expo.modules.updates.EXPO_UPDATES_CHECK_ON_LAUNCH
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:5-105
+	android:value
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:81-103
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:23:16-80
+meta-data#expo.modules.updates.EXPO_UPDATES_LAUNCH_WAIT_MS
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:5-99
+	android:value
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:80-97
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:24:16-79
+activity#com.anonymous.procameraapp.MainActivity
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:5-30:16
+	android:screenOrientation
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:309-345
+	android:launchMode
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:154-185
+	android:windowSoftInputMode
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:186-238
+	android:exported
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:285-308
+	android:configChanges
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:44-153
+	android:theme
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:239-284
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:25:15-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:26:7-29:23
+action#android.intent.action.MAIN
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:27:9-60
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:27:17-58
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:28:9-68
+	android:name
+		ADDED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml:28:19-66
+uses-sdk
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+MERGED from [:react-native-gesture-handler] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-gesture-handler] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-gesture-handler\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-safe-area-context] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-safe-area-context] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-safe-area-context\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-screens] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-screens\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-screens] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-screens\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-reanimated] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-reanimated] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-reanimated\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:6:5-44
+MERGED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:6:5-44
+MERGED from [:react-native-worklets] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-worklets\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:react-native-worklets] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\react-native-worklets\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo-log-box] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\@expo\log-box\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo-log-box] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\@expo\log-box\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.font:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c5bb6bb979612030871aadac16367f4b\transformed\expo.modules.font-55.0.4\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.font:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c5bb6bb979612030871aadac16367f4b\transformed\expo.modules.font-55.0.4\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:4:5-44
+MERGED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:4:5-44
+MERGED from [com.facebook.react:react-android:0.83.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\60ddc0473ee447078e233d10153a3638\transformed\react-android-0.83.2-release\AndroidManifest.xml:10:5-44
+MERGED from [com.facebook.react:react-android:0.83.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\60ddc0473ee447078e233d10153a3638\transformed\react-android-0.83.2-release\AndroidManifest.xml:10:5-44
+MERGED from [:expo-constants] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-constants\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [:expo-constants] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-constants\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.webview:expo.modules.webview:55.0.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9c9aec16bbabd43428ae6924b2dcd7e4\transformed\expo.modules.webview-55.0.3\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.webview:expo.modules.webview:55.0.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9c9aec16bbabd43428ae6924b2dcd7e4\transformed\expo.modules.webview-55.0.3\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.asset:expo.modules.asset:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\92693c259cb5342267aad14b02e51bfb\transformed\expo.modules.asset-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.asset:expo.modules.asset:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\92693c259cb5342267aad14b02e51bfb\transformed\expo.modules.asset-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.blur:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\410e0b3cd2716f2e1180439bb024dd1f\transformed\expo.modules.blur-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.blur:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\410e0b3cd2716f2e1180439bb024dd1f\transformed\expo.modules.blur-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:6:5-44
+MERGED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:6:5-44
+MERGED from [host.exp.exponent:expo.modules.haptics:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f5bda62d21c64ec6c8e82db8ce36bf7e\transformed\expo.modules.haptics-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.haptics:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f5bda62d21c64ec6c8e82db8ce36bf7e\transformed\expo.modules.haptics-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.keepawake:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cf51b9cf581a6099852b98d0e2dfb3e1\transformed\expo.modules.keepawake-55.0.4\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.keepawake:55.0.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cf51b9cf581a6099852b98d0e2dfb3e1\transformed\expo.modules.keepawake-55.0.4\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.lineargradient:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3b36fd7e6179f4f755a5805eb038eb70\transformed\expo.modules.lineargradient-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.lineargradient:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3b36fd7e6179f4f755a5805eb038eb70\transformed\expo.modules.lineargradient-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.linking:55.0.8] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3e0538f030a6b9051423fb358eb26b5\transformed\expo.modules.linking-55.0.8\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.linking:55.0.8] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3e0538f030a6b9051423fb358eb26b5\transformed\expo.modules.linking-55.0.8\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.medialibrary:55.0.10] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0b4c9f84c78d4144aeb8348b2b0cff05\transformed\expo.modules.medialibrary-55.0.10\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.router:expo.modules.router:55.0.7] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14664b3fea99d7489333940820d14209\transformed\expo.modules.router-55.0.7\AndroidManifest.xml:5:5-44
+MERGED from [expo.modules.router:expo.modules.router:55.0.7] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14664b3fea99d7489333940820d14209\transformed\expo.modules.router-55.0.7\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b46b217c3af3d2de7de0f0730d4c4b13\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b46b217c3af3d2de7de0f0730d4c4b13\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-mlkit-vision:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b9b423de50babdf64b63b8c4b46d7674\transformed\camera-mlkit-vision-1.5.1\AndroidManifest.xml:18:5-20:70
+MERGED from [androidx.camera:camera-mlkit-vision:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b9b423de50babdf64b63b8c4b46d7674\transformed\camera-mlkit-vision-1.5.1\AndroidManifest.xml:18:5-20:70
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera:camera-video:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5b36ccf4154ec309bfcbfafa2442ae05\transformed\camera-video-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-video:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5b36ccf4154ec309bfcbfafa2442ae05\transformed\camera-video-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b4723412db8caab796e88433b47818f1\transformed\camera-lifecycle-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-lifecycle:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b4723412db8caab796e88433b47818f1\transformed\camera-lifecycle-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.camera:camera-view:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\913a8789c61a42698c4b8faf618445ce\transformed\camera-view-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera:camera-view:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\913a8789c61a42698c4b8faf618445ce\transformed\camera-view-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:glide-plugin:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c422bab1975bcfa0db60928663da9253\transformed\glide-plugin-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:glide-plugin:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c422bab1975bcfa0db60928663da9253\transformed\glide-plugin-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b3ec22aba20f8ab7bb7badc55ea17272\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b3ec22aba20f8ab7bb7badc55ea17272\transformed\appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83403170eb525a4bbaa62f8f0e12b817\transformed\constraintlayout-2.1.0\AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83403170eb525a4bbaa62f8f0e12b817\transformed\constraintlayout-2.1.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\05259cd6f617775fa1f43f797bcdcc9c\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\05259cd6f617775fa1f43f797bcdcc9c\transformed\barcode-scanning-17.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6948958205cdd36d6ef5b67f0557d17\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:barcode-scanning-common:17.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6948958205cdd36d6ef5b67f0557d17\transformed\barcode-scanning-common-17.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:6:5-44
+MERGED from [com.github.penfeizhou.android.animation:awebp:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\171f50a051b76cff13db03064769d97e\transformed\awebp-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:awebp:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\171f50a051b76cff13db03064769d97e\transformed\awebp-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:apng:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\70c00ee291e3a777db8a2415814c802f\transformed\apng-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:apng:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\70c00ee291e3a777db8a2415814c802f\transformed\apng-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:gif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\de26225d133d9c9841f2085b91f76ba4\transformed\gif-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:gif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\de26225d133d9c9841f2085b91f76ba4\transformed\gif-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:avif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2b316f839d34b50c0e082b9ea8742e5b\transformed\avif-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:avif:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2b316f839d34b50c0e082b9ea8742e5b\transformed\avif-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:frameanimation:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d569fac35007b8298a716fd85ceb5eb1\transformed\frameanimation-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.penfeizhou.android.animation:frameanimation:3.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d569fac35007b8298a716fd85ceb5eb1\transformed\frameanimation-3.0.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2156875ab6fc76cd1dd3bea8e46a7689\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2156875ab6fc76cd1dd3bea8e46a7689\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9a127c40fa3494644a06f04c55a7c351\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9a127c40fa3494644a06f04c55a7c351\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [com.github.bumptech.glide:avif-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c65bb2f6d45f674dd70c8ac3fe559e3\transformed\avif-integration-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:avif-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c65bb2f6d45f674dd70c8ac3fe559e3\transformed\avif-integration-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [jp.wasabeef:glide-transformations:4.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\969c2a4714354274e494e851348afa94\transformed\glide-transformations-4.3.0\AndroidManifest.xml:5:5-7:41
+MERGED from [jp.wasabeef:glide-transformations:4.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\969c2a4714354274e494e851348afa94\transformed\glide-transformations-4.3.0\AndroidManifest.xml:5:5-7:41
+MERGED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2ae8836356f3a227448589506557bf71\transformed\glide-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:glide:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2ae8836356f3a227448589506557bf71\transformed\glide-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\af7e040b57a7f395a93efbdbfd576138\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\af7e040b57a7f395a93efbdbfd576138\transformed\viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f005e88b7a21907bca8b31d6fc29abdf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.mlkit:vision-interfaces:16.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f005e88b7a21907bca8b31d6fc29abdf\transformed\vision-interfaces-16.3.0\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8bd77048de81a4a1e316bad1dc67ecf6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8bd77048de81a4a1e316bad1dc67ecf6\transformed\play-services-tasks-18.2.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:3:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3cd27e4cda59c7bb7bc7f88d2de200e6\transformed\fragment-1.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3cd27e4cda59c7bb7bc7f88d2de200e6\transformed\fragment-1.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\849b8ef618ae8d1580b727c9dd84b123\transformed\fragment-ktx-1.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment-ktx:1.8.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\849b8ef618ae8d1580b727c9dd84b123\transformed\fragment-ktx-1.8.9\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd2f8345bdd0de47bc7ef2967a9558ab\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd2f8345bdd0de47bc7ef2967a9558ab\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b5eacdd7cbf436ec7f3bc6d7d72d75e6\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b5eacdd7cbf436ec7f3bc6d7d72d75e6\transformed\coordinatorlayout-1.2.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a8bc987827b03f12aaa8a115846312f5\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a8bc987827b03f12aaa8a115846312f5\transformed\swiperefreshlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b11e319c55a0783a4fbd42f3ae640cb6\transformed\autofill-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b11e319c55a0783a4fbd42f3ae640cb6\transformed\autofill-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [com.facebook.fresco:animated-gif:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae7cbc2a0980318ac6b29a2a25c955d0\transformed\animated-gif-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:animated-gif:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae7cbc2a0980318ac6b29a2a25c955d0\transformed\animated-gif-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:webpsupport:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\dd191d41e93f6501a7a17a2046ad5099\transformed\webpsupport-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:webpsupport:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\dd191d41e93f6501a7a17a2046ad5099\transformed\webpsupport-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e9584270fb585dd3480821eaae95f7d6\transformed\fresco-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fresco:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e9584270fb585dd3480821eaae95f7d6\transformed\fresco-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4c7c2824ab147ae21bde64e71b9a7d8\transformed\imagepipeline-okhttp3-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-okhttp3:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4c7c2824ab147ae21bde64e71b9a7d8\transformed\imagepipeline-okhttp3-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:animated-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e1d4f1e99f7583dda7f4b4735258fc9b\transformed\animated-base-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:animated-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e1d4f1e99f7583dda7f4b4735258fc9b\transformed\animated-base-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:animated-drawable:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6b591f9fabb408c0354e186e9b5f915\transformed\animated-drawable-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:animated-drawable:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b6b591f9fabb408c0354e186e9b5f915\transformed\animated-drawable-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-options:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9b6065305b3f8699fec90644e8063e94\transformed\vito-options-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-options:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9b6065305b3f8699fec90644e8063e94\transformed\vito-options-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7ba40c995a4071f79f1115ab48e86040\transformed\drawee-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:drawee:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7ba40c995a4071f79f1115ab48e86040\transformed\drawee-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\576473ee31e9c049db63294df256e811\transformed\nativeimagefilters-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagefilters:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\576473ee31e9c049db63294df256e811\transformed\nativeimagefilters-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2e6fd7f28d761f394ac132de3d408d4a\transformed\memory-type-native-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2e6fd7f28d761f394ac132de3d408d4a\transformed\memory-type-native-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c17a4cecd0ce5ecd83eef5eff29ab9f6\transformed\memory-type-java-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-java:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c17a4cecd0ce5ecd83eef5eff29ab9f6\transformed\memory-type-java-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\535348b57afb213347b569d550f0004a\transformed\imagepipeline-native-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-native:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\535348b57afb213347b569d550f0004a\transformed\imagepipeline-native-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\487377c31e71d4da5b1690515c151b62\transformed\memory-type-ashmem-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:memory-type-ashmem:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\487377c31e71d4da5b1690515c151b62\transformed\memory-type-ashmem-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91fc617a6633ed3dba8542f05239a329\transformed\imagepipeline-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91fc617a6633ed3dba8542f05239a329\transformed\imagepipeline-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\59eeefb4098286c64dec423ac5bc5dac\transformed\nativeimagetranscoder-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:nativeimagetranscoder:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\59eeefb4098286c64dec423ac5bc5dac\transformed\nativeimagetranscoder-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6edec29663c460176b393aed741c94f8\transformed\imagepipeline-base-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:imagepipeline-base:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6edec29663c460176b393aed741c94f8\transformed\imagepipeline-base-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:urimod:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96dbac9044a397bcb2383bdb5d8c0872\transformed\urimod-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:urimod:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96dbac9044a397bcb2383bdb5d8c0872\transformed\urimod-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-source:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ebfd16f75c43b184cd8fb8eb6e06f948\transformed\vito-source-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-source:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ebfd16f75c43b184cd8fb8eb6e06f948\transformed\vito-source-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14e751c1e786ff2b9464bce758dc25a7\transformed\middleware-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:middleware:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\14e751c1e786ff2b9464bce758dc25a7\transformed\middleware-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\77ee66fea1e8a9c7278340935bcdabca\transformed\ui-common-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-common:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\77ee66fea1e8a9c7278340935bcdabca\transformed\ui-common-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cb1a906683ffe68f08c6663c50601314\transformed\soloader-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:soloader:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cb1a906683ffe68f08c6663c50601314\transformed\soloader-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\df7295ca11066cb24ab16dc067251b8a\transformed\fbcore-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:fbcore:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\df7295ca11066cb24ab16dc067251b8a\transformed\fbcore-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b686af0069f8e4c52c75df63dc6ef831\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b686af0069f8e4c52c75df63dc6ef831\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d5d51c3aae963243627edeeeaee9df5e\transformed\documentfile-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.documentfile:documentfile:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d5d51c3aae963243627edeeeaee9df5e\transformed\documentfile-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3fe39f3697fb184c687b247c666250c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a3fe39f3697fb184c687b247c666250c\transformed\emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition-ktx:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1569aa59ef0c1f7556dcc860159fa199\transformed\transition-ktx-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition-ktx:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1569aa59ef0c1f7556dcc860159fa199\transformed\transition-ktx-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4d1c706208610c7bf3c4584a8de5e51\transformed\transition-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e4d1c706208610c7bf3c4584a8de5e51\transformed\transition-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0816e285a3f26b334a000787de20537e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\0816e285a3f26b334a000787de20537e\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f639d55ee38de3ee99dc02146bcd52af\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f639d55ee38de3ee99dc02146bcd52af\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\43483f0dfc807ab98e6815f7d851a88c\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\43483f0dfc807ab98e6815f7d851a88c\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd81726bde3e59eff8fec7b7a09eb884\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\cd81726bde3e59eff8fec7b7a09eb884\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c30380080f20a416f018b68c1d77086\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4c30380080f20a416f018b68c1d77086\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media:media:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\20ed6e8c866eed353cac419fe21a612b\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\20ed6e8c866eed353cac419fe21a612b\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9d0627d23c6d72cc9b7a9b5d84838ab5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9d0627d23c6d72cc9b7a9b5d84838ab5\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91419f99a596cceafda13b265a280a8f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\91419f99a596cceafda13b265a280a8f\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d85c812ce90b17d5d8e8d0db9c7dd25\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d85c812ce90b17d5d8e8d0db9c7dd25\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e0b215323855ce8e1450a28635f6ceb9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e0b215323855ce8e1450a28635f6ceb9\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1da90413fbb6cd595b8ce049857c7055\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1da90413fbb6cd595b8ce049857c7055\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5afc7a2ac13b832258d221c26907ffe8\transformed\activity-ktx-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5afc7a2ac13b832258d221c26907ffe8\transformed\activity-ktx-1.11.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7badc9a54b6e20b0a174784e234245cf\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7badc9a54b6e20b0a174784e234245cf\transformed\activity-1.11.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae54946219fe7459634f510439327498\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ae54946219fe7459634f510439327498\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\eb4474fa6d28efe9ebfdb58c3089abfd\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\eb4474fa6d28efe9ebfdb58c3089abfd\transformed\savedstate-ktx-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1a3f90b8b5be9c8dfe468cbf10558f01\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1a3f90b8b5be9c8dfe468cbf10558f01\transformed\savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\17e14c39fe2d6e36cc9a0b7437e57239\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\17e14c39fe2d6e36cc9a0b7437e57239\transformed\lifecycle-viewmodel-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2cdfd8e9c502e0ca37b3bf2ff9e66f06\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2cdfd8e9c502e0ca37b3bf2ff9e66f06\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fcd343201fe62448ef22e7e27c8935b7\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fcd343201fe62448ef22e7e27c8935b7\transformed\lifecycle-runtime-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5567d2d6ab219676f745d67b005c9a87\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5567d2d6ab219676f745d67b005c9a87\transformed\lifecycle-livedata-core-ktx-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\045fbd66693682e05ecd08e56ed65b04\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\045fbd66693682e05ecd08e56ed65b04\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ab82ff9ad1abe9e4b4d5df7d36b612c1\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ab82ff9ad1abe9e4b4d5df7d36b612c1\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7b67342386f00a1c51ae418120a4095\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7b67342386f00a1c51ae418120a4095\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\706475136dfcab28a4f99754b63f71b8\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\706475136dfcab28a4f99754b63f71b8\transformed\lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8f8f2fa0bc2fbcf73ac84fb32488eaaf\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\8f8f2fa0bc2fbcf73ac84fb32488eaaf\transformed\core-ktx-1.17.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7d380b3f5dd8938ea8bf25f15c310de\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c7d380b3f5dd8938ea8bf25f15c310de\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\caff3ab1c8d182fef05bb465dc4dd549\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing-ktx:1.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\caff3ab1c8d182fef05bb465dc4dd549\transformed\tracing-ktx-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [com.facebook.fresco:ui-core:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5157f4a20372d797517e77940141a4ab\transformed\ui-core-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:ui-core:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\5157f4a20372d797517e77940141a4ab\transformed\ui-core-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.hermes:hermes-android:0.14.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d956736c94b8ea00c5531a9891d1ab19\transformed\hermes-android-0.14.1-release\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.hermes:hermes-android:0.14.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\d956736c94b8ea00c5531a9891d1ab19\transformed\hermes-android-0.14.1-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1d863f0d4ad715481e2a11e676d0122c\transformed\exifinterface-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1d863f0d4ad715481e2a11e676d0122c\transformed\exifinterface-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b40ae27b825aea21208bceaaa5231df2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b40ae27b825aea21208bceaaa5231df2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9bb2717a112977c044dddf5625365645\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9bb2717a112977c044dddf5625365645\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\75d1989866fd49bf7d724dd5ac94d824\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\75d1989866fd49bf7d724dd5ac94d824\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9ef28742a5b62bf17502bfec07e1149b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9ef28742a5b62bf17502bfec07e1149b\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7809c40b4583673357f9e6f5c8cc8346\transformed\featurecombinationquery-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.camera.featurecombinationquery:featurecombinationquery:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7809c40b4583673357f9e6f5c8cc8346\transformed\featurecombinationquery-1.5.1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3445b9334f738126391359224d3ad7bd\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.android.datatransport:transport-api:2.2.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3445b9334f738126391359224d3ad7bd\transformed\transport-api-2.2.1\AndroidManifest.xml:18:5-20:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f1aca5b28262c7ba16499a2a5ee50bde\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-components:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f1aca5b28262c7ba16499a2a5ee50bde\transformed\firebase-components-16.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\976ec3aae4ba93ca08fa27e17f279af7\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.google.firebase:firebase-encoders-json:17.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\976ec3aae4ba93ca08fa27e17f279af7\transformed\firebase-encoders-json-17.1.0\AndroidManifest.xml:19:5-21:41
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a736b5c9afd2379f1dbe495c4d905b05\transformed\gifdecoder-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:gifdecoder:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a736b5c9afd2379f1dbe495c4d905b05\transformed\gifdecoder-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ba7bb923cf6df1a94b33b14de9414151\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ba7bb923cf6df1a94b33b14de9414151\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fdd8a03cab2df7deeb613d4d4bd3cb41\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\fdd8a03cab2df7deeb613d4d4bd3cb41\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3765242ecf5e66c6088eff94df2724ac\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3765242ecf5e66c6088eff94df2724ac\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7a4c290df975e7e1e591549c382f8721\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\7a4c290df975e7e1e591549c382f8721\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\12e5c6b632c2bec68888ff26352e0e5a\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\12e5c6b632c2bec68888ff26352e0e5a\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-renderer:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d7d5820ce759ee5809a2e23557f08bb\transformed\vito-renderer-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fresco:vito-renderer:3.6.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3d7d5820ce759ee5809a2e23557f08bb\transformed\vito-renderer-3.6.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83198c47a1c402754cadaa99718025d1\transformed\fbjni-0.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.fbjni:fbjni:0.7.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\83198c47a1c402754cadaa99718025d1\transformed\fbjni-0.7.0\AndroidManifest.xml:5:5-44
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:7:5-9:41
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:7:5-9:41
+MERGED from [com.github.Dimezis:BlurView:version-3.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3bd4bb06babaaa0849d71d4a19cfa37f\transformed\BlurView-version-3.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.github.Dimezis:BlurView:version-3.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\3bd4bb06babaaa0849d71d4a19cfa37f\transformed\BlurView-version-3.1.0\AndroidManifest.xml:5:5-44
+MERGED from [com.caverock:androidsvg-aar:1.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\712bdf7d89a366f313f2ea2e06407ee4\transformed\androidsvg-aar-1.4\AndroidManifest.xml:7:5-9:41
+MERGED from [com.caverock:androidsvg-aar:1.4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\712bdf7d89a366f313f2ea2e06407ee4\transformed\androidsvg-aar-1.4\AndroidManifest.xml:7:5-9:41
+MERGED from [org.aomedia.avif.android:avif:1.1.1.14d8e3c4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9efb87d88210566a68cded90bbb4097d\transformed\avif-1.1.1.14d8e3c4\AndroidManifest.xml:4:5-44
+MERGED from [org.aomedia.avif.android:avif:1.1.1.14d8e3c4] C:\Users\rizki\.gradle\caches\9.0.0\transforms\9efb87d88210566a68cded90bbb4097d\transformed\avif-1.1.1.14d8e3c4\AndroidManifest.xml:4:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\847b4975f945dc95c7611caf4329bb42\transformed\disklrucache-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.github.bumptech.glide:disklrucache:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\847b4975f945dc95c7611caf4329bb42\transformed\disklrucache-5.0.5\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\89a265982a85507bfadd68f657746897\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.odml:image:1.0.0-beta1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\89a265982a85507bfadd68f657746897\transformed\image-1.0.0-beta1\AndroidManifest.xml:5:5-44
+	tools:overrideLibrary
+		ADDED from [androidx.camera:camera-mlkit-vision:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b9b423de50babdf64b63b8c4b46d7674\transformed\camera-mlkit-vision-1.5.1\AndroidManifest.xml:20:9-67
+	android:targetSdkVersion
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\android\app\src\main\AndroidManifest.xml
+meta-data#org.unimodules.core.AppLoader#react-native-headless
+ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:9:9-11:89
+	android:value
+		ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:11:13-86
+	android:name
+		ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:10:13-79
+meta-data#com.facebook.soloader.enabled
+ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:12:9-15:45
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:12:9-14:37
+MERGED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:12:9-14:37
+	tools:replace
+		ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:15:13-42
+	android:value
+		ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:14:13-33
+		REJECTED from [com.facebook.soloader:soloader:0.12.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\a31f83d403d09aa2742ae5789333a2bc\transformed\soloader-0.12.1\AndroidManifest.xml:14:13-34
+	android:name
+		ADDED from [:expo-modules-core] C:\Users\rizki\.gemini\antigravity\scratch\pro-camera-app\node_modules\expo-modules-core\android\build\intermediates\merged_manifest\release\processReleaseManifest\AndroidManifest.xml:13:13-57
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:12:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [expo.modules.image:expo.modules.image:55.0.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\c0df47cb60e31ea7cd064b04937c23df\transformed\expo.modules.image-55.0.6\AndroidManifest.xml:12:22-76
+meta-data#com.google.mlkit.vision.DEPENDENCIES
+ADDED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:11:9-13:42
+	android:value
+		ADDED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:13:13-39
+	android:name
+		ADDED from [host.exp.exponent:expo.modules.camera:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1f63c4d2b73417543a083bc3e2313d0\transformed\expo.modules.camera-55.0.11\AndroidManifest.xml:12:13-64
+intent#action:name:android.intent.action.OPEN_DOCUMENT_TREE
+ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:19:9-21:18
+action#android.intent.action.OPEN_DOCUMENT_TREE
+ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:20:13-79
+	android:name
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:20:21-76
+provider#expo.modules.filesystem.FileSystemFileProvider
+ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:25:9-34:20
+	android:grantUriPermissions
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:29:13-47
+	android:authorities
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:27:13-74
+	android:exported
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:28:13-37
+	tools:replace
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:30:13-48
+	android:name
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:26:13-74
+meta-data#android.support.FILE_PROVIDER_PATHS
+ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:31:13-33:70
+	android:resource
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:33:17-67
+	android:name
+		ADDED from [host.exp.exponent:expo.modules.filesystem:55.0.11] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b1c2ab744a7ee7080b8a03d54552418a\transformed\expo.modules.filesystem-55.0.11\AndroidManifest.xml:32:17-67
+uses-permission#android.permission.ACTIVITY_RECOGNITION
+ADDED from [host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from [host.exp.exponent:expo.modules.sensors:55.0.9] C:\Users\rizki\.gradle\caches\9.0.0\transforms\289057babb4543744b8dcb975f1b2567\transformed\expo.modules.sensors-55.0.9\AndroidManifest.xml:7:22-76
+intent#action:name:androidx.camera.extensions.action.VENDOR_ACTION
+ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:23:9-25:18
+action#androidx.camera.extensions.action.VENDOR_ACTION
+ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:24:13-86
+	android:name
+		ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:24:21-83
+uses-library#androidx.camera.extensions.impl
+ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:29:9-31:40
+	android:required
+		ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [androidx.camera:camera-extensions:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\99ff6e5ea19ac2592ae630d5669dd007\transformed\camera-extensions-1.5.1\AndroidManifest.xml:30:13-59
+service#androidx.camera.core.impl.MetadataHolderService
+ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:24:9-33:19
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:29:9-33:78
+MERGED from [androidx.camera:camera-core:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\ff7b452db12c1014b6209adfe9136c75\transformed\camera-core-1.5.1\AndroidManifest.xml:29:9-33:78
+	tools:node
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:29:13-31
+	android:enabled
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:26:13-36
+	android:exported
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:28:13-75
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:25:13-75
+meta-data#androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER
+ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:30:13-32:89
+	android:value
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:32:17-86
+	android:name
+		ADDED from [androidx.camera:camera-camera2:1.5.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\74dd1307f27a2ae74aed20e52370088c\transformed\camera-camera2-1.5.1\AndroidManifest.xml:31:17-103
+activity#com.google.mlkit.vision.codescanner.internal.GmsBarcodeScanningDelegateActivity
+ADDED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:15:9-20:20
+	android:screenOrientation
+		ADDED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:18:13-49
+	android:exported
+		ADDED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:17:13-37
+	tools:ignore
+		ADDED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:19:13-42
+	android:name
+		ADDED from [com.google.android.gms:play-services-code-scanner:16.1.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\81613d5a5eb66fd8ca3e441403e45a22\transformed\play-services-code-scanner-16.1.0\AndroidManifest.xml:16:13-107
+service#com.google.mlkit.common.internal.MlKitComponentDiscoveryService
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:9:9-15:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+MERGED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:15:9-23:19
+	android:exported
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+	tools:targetApi
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:19:13-32
+	android:directBootAware
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+meta-data#com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar
+ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e875bcaaaa55177f0e149742656002c8\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+meta-data#com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar
+ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+	android:value
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+	android:name
+		ADDED from [com.google.mlkit:vision-common:17.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\f35f3af0543c09408c1c41bcdaff2ef7\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+provider#com.google.mlkit.common.internal.MlKitInitProvider
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+	android:authorities
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+	android:exported
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+	android:initOrder
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+meta-data#com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar
+ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+	android:value
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+	android:name
+		ADDED from [com.google.mlkit:common:18.11.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1942754f1a625cd11940c1a99354688d\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+meta-data#com.bumptech.glide.integration.okhttp3.OkHttpGlideModule
+ADDED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:8:9-10:43
+	android:value
+		ADDED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:10:13-40
+	android:name
+		ADDED from [com.github.bumptech.glide:okhttp3-integration:5.0.5] C:\Users\rizki\.gradle\caches\9.0.0\transforms\4ccda7b978c4f2832a45b5540d2731aa\transformed\okhttp3-integration-5.0.5\AndroidManifest.xml:9:13-84
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.5.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\1fbcee5db59cda871db6466ce07b5ca6\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\e78b9c422725c6ca35bef6069f3b65a7\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\rizki\.gradle\caches\9.0.0\transforms\6ccf1c33ed78e80ba387923a25d7708b\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\51dee3b18573eeeaf2421032a1a93b90\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+permission#com.anonymous.procameraapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+uses-permission#com.anonymous.procameraapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.17.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\b19f04f1770084c988c6d0f226645767\transformed\core-1.17.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\rizki\.gradle\caches\9.0.0\transforms\93f126c76ee543368729d03982f24584\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\rizki\.gradle\caches\9.0.0\transforms\2985a3248f225f166353e4c2b610489a\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+service#com.google.android.datatransport.runtime.backends.TransportBackendDiscovery
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+MERGED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:36:9-38:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+meta-data#backend:com.google.android.datatransport.cct.CctBackendFactory
+ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+	android:value
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+	android:name
+		ADDED from [com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\rizki\.gradle\caches\9.0.0\transforms\96835efc0187010cd96f72b7dfded783\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+service#com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+	android:permission
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+receiver#com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver
+ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+	android:exported
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+	android:name
+		ADDED from [com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\rizki\.gradle\caches\9.0.0\transforms\27924e1a258bdf7ce1ded5ca58f31d93\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132

@@ -1,8 +1,12 @@
 import { create } from 'zustand';
 
 export type CameraMode = 'photo' | 'video' | 'pro' | 'portrait' | 'night' | 'timelapse';
-export type FlashMode = 'off' | 'on' | 'auto';
+export type FlashMode = 'off' | 'on' | 'auto' | 'torch';
 export type AspectRatio = '4:3' | '16:9' | '1:1';
+export type VideoResolution = '2160p' | '1080p' | '720p' | '480p';
+export type VideoFps = 24 | 30 | 60 | 120;
+export type PictureProfile = 'STD' | 'VIVID' | 'NTRL' | 'CLEAR' | 'DEEP' | 'PORT' | 'LAND' | 'SUNS' | 'NITE' | 'SLOG';
+export type PhotoQuality = 'max' | 'high' | 'medium' | 'low';
 
 export interface CapturedImage {
   id: string;
@@ -28,6 +32,15 @@ interface CameraState {
   // Aspect ratio
   aspectRatio: AspectRatio;
   cycleAspectRatio: () => void;
+  setAspectRatio: (ratio: AspectRatio) => void;
+
+  // Self-timer
+  selfTimer: 0 | 3 | 10;
+  cycleSelfTimer: () => void;
+
+  // HDR
+  hdrEnabled: boolean;
+  toggleHdr: () => void;
 
   // Pro controls
   iso: number;
@@ -68,6 +81,10 @@ interface CameraState {
   setTimelapseProgress: (progress: number) => void;
   timelapseCaptureCount: number;
   setTimelapseCaptureCount: (count: number) => void;
+  timelapseFrameLimit: number | null;   // null = unlimited
+  setTimelapseFrameLimit: (limit: number | null) => void;
+  timelapsePreset: 'custom' | 'star';
+  setTimelapsePreset: (preset: 'custom' | 'star') => void;
 
   // Burst
   isBurstMode: boolean;
@@ -97,9 +114,43 @@ interface CameraState {
   // Active pro control
   activeProControl: string | null;
   setActiveProControl: (control: string | null) => void;
+
+  // AF / AE lock
+  afLocked: boolean;
+  setAfLocked: (locked: boolean) => void;
+  aeLocked: boolean;
+  setAeLocked: (locked: boolean) => void;
+
+  // RAW capture
+  rawCapture: boolean;
+  setRawCapture: (raw: boolean) => void;
+
+  // Picture profile (Sony-style)
+  pictureProfile: PictureProfile;
+  setPictureProfile: (profile: PictureProfile) => void;
+
+  // Video settings
+  videoResolution: VideoResolution;
+  setVideoResolution: (res: VideoResolution) => void;
+  videoFps: VideoFps;
+  setVideoFps: (fps: VideoFps) => void;
+
+  // Photo quality
+  photoQuality: PhotoQuality;
+  setPhotoQuality: (q: PhotoQuality) => void;
+
+  // Real camera capture callback (set by CameraScreen when CameraView mounts)
+  captureCallback: (() => Promise<string | null>) | null;
+  setCaptureCallback: (fn: (() => Promise<string | null>) | null) => void;
+
+  // Real video recording callbacks
+  startRecordingCallback: (() => void) | null;
+  setStartRecordingCallback: (fn: (() => void) | null) => void;
+  stopRecordingCallback: (() => void) | null;
+  setStopRecordingCallback: (fn: (() => void) | null) => void;
 }
 
-const FLASH_CYCLE: FlashMode[] = ['off', 'auto', 'on'];
+const FLASH_CYCLE: FlashMode[] = ['off', 'auto', 'on', 'torch'];
 const RATIO_CYCLE: AspectRatio[] = ['4:3', '16:9', '1:1'];
 
 export const useCameraStore = create<CameraState>((set, get) => ({
@@ -127,8 +178,20 @@ export const useCameraStore = create<CameraState>((set, get) => ({
     const idx = RATIO_CYCLE.indexOf(current);
     set({ aspectRatio: RATIO_CYCLE[(idx + 1) % RATIO_CYCLE.length] });
   },
+  setAspectRatio: (ratio) => set({ aspectRatio: ratio }),
 
-  // Pro controls
+  // Self-timer
+  selfTimer: 0,
+  cycleSelfTimer: () => {
+    const current = get().selfTimer;
+    const next = current === 0 ? 3 : current === 3 ? 10 : 0;
+    set({ selfTimer: next as 0 | 3 | 10 });
+  },
+
+  // HDR
+  hdrEnabled: false,
+  toggleHdr: () => set((s) => ({ hdrEnabled: !s.hdrEnabled })),
+
   iso: 400,
   setIso: (iso) => set({ iso }),
   shutterSpeed: 125,
@@ -167,6 +230,10 @@ export const useCameraStore = create<CameraState>((set, get) => ({
   setTimelapseProgress: (progress) => set({ timelapseProgress: progress }),
   timelapseCaptureCount: 0,
   setTimelapseCaptureCount: (count) => set({ timelapseCaptureCount: count }),
+  timelapseFrameLimit: null,
+  setTimelapseFrameLimit: (limit) => set({ timelapseFrameLimit: limit }),
+  timelapsePreset: 'custom',
+  setTimelapsePreset: (preset) => set({ timelapsePreset: preset }),
 
   // Burst
   isBurstMode: false,
@@ -197,4 +264,38 @@ export const useCameraStore = create<CameraState>((set, get) => ({
   // Active pro control
   activeProControl: null,
   setActiveProControl: (control) => set({ activeProControl: control }),
+
+  // AF / AE lock
+  afLocked: false,
+  setAfLocked: (locked) => set({ afLocked: locked }),
+  aeLocked: false,
+  setAeLocked: (locked) => set({ aeLocked: locked }),
+
+  // RAW capture
+  rawCapture: false,
+  setRawCapture: (raw) => set({ rawCapture: raw }),
+
+  // Picture profile
+  pictureProfile: 'STD',
+  setPictureProfile: (profile) => set({ pictureProfile: profile }),
+
+  // Video settings
+  videoResolution: '1080p',
+  setVideoResolution: (res) => set({ videoResolution: res }),
+  videoFps: 30,
+  setVideoFps: (fps) => set({ videoFps: fps }),
+
+  // Photo quality
+  photoQuality: 'max',
+  setPhotoQuality: (q) => set({ photoQuality: q }),
+
+  // Real camera capture callback
+  captureCallback: null,
+  setCaptureCallback: (fn) => set({ captureCallback: fn }),
+
+  // Real video recording callbacks
+  startRecordingCallback: null,
+  setStartRecordingCallback: (fn) => set({ startRecordingCallback: fn }),
+  stopRecordingCallback: null,
+  setStopRecordingCallback: (fn) => set({ stopRecordingCallback: fn }),
 }));

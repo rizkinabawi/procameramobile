@@ -1,0 +1,49 @@
+﻿.\gradlew.bat : 
+At line:1 char:1
++ .\gradlew.bat 
+assembleRelease > 
+build.log 2>&1; 
+Get-Content build.log 
+...
++ ~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo      
+        : NotSpecified: 
+(:St    ring) [], 
+RemoteExcept    ion
+    + 
+FullyQualifiedErrorI    
+d : NativeCommandError
+ 
+FAILURE: Build failed 
+with an exception.
+
+* Where:
+Settings file 'C:\Users\
+rizki\.gemini\antigravit
+y\scratch\pro-camera-app
+\android\settings.gradle
+' line: 3
+
+* What went wrong:
+A problem occurred 
+evaluating settings 
+'android'.
+> Process 'command 
+'node'' finished with 
+non-zero exit value 1
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or 
+--debug option to get 
+more log output.
+> Run with --scan to 
+generate a Build Scan 
+(Powered by Develocity).
+> Get more help at 
+https://help.gradle.org.
+
+BUILD FAILED in 2s

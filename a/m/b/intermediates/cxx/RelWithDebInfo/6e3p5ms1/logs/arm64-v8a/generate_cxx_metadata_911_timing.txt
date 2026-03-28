@@ -1,0 +1,18 @@
+# C/C++ build system timings
+generate_cxx_metadata
+  [gap of 356ms]
+  create-invalidation-state 143ms
+  generate-prefab-packages
+    [gap of 2307ms]
+    exec-prefab 18757ms
+    [gap of 1514ms]
+  generate-prefab-packages completed in 22578ms
+  execute-generate-process
+    [gap of 17ms]
+    exec-configure 20996ms
+    [gap of 1347ms]
+  execute-generate-process completed in 22360ms
+  [gap of 153ms]
+  write-metadata-json-to-file 57ms
+generate_cxx_metadata completed in 46086ms
+

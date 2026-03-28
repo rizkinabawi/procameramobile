@@ -1,0 +1,27 @@
+{
+  "installationFolder": "C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native-reanimated\\android\\build\\intermediates\\prefab_package\\release\\prefab",
+  "gradlePath": ":react-native-reanimated",
+  "packageInfo": {
+    "packageName": "react-native-reanimated",
+    "packageVersion": "4.2.1",
+    "packageSchemaVersion": 2,
+    "packageDependencies": [],
+    "modules": [
+      {
+        "moduleName": "reanimated",
+        "moduleHeaders": "C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native-reanimated\\android\\build\\prefab-headers\\reanimated",
+        "moduleExportLibraries": [],
+        "abis": [
+          {
+            "abiName": "arm64-v8a",
+            "abiApi": 29,
+            "abiNdkMajor": 27,
+            "abiStl": "c++_shared",
+            "abiLibrary": "C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native-reanimated\\android\\build\\intermediates\\cxx\\RelWithDebInfo\\3v2g6i5t\\obj\\arm64-v8a\\libreanimated.so",
+            "abiAndroidGradleBuildJsonFile": "C:\\Users\\rizki\\.gemini\\antigravity\\scratch\\pro-camera-app\\node_modules\\react-native-reanimated\\android\\.cxx\\RelWithDebInfo\\3v2g6i5t\\arm64-v8a\\android_gradle_build.json"
+          }
+        ]
+      }
+    ]
+  }
+}
